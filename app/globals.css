@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f6f8ec;
+  --secondary: #c5c6bd;
+  --accent: #fe6b3d;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --font-space: var(--font-space);
+  --font-mono: var(--font-geist-mono);
+}
+
+@layer components {
+  .info-card {
+    @apply max-w-xs p-8 flex flex-col gap-4 text-left border border-accent rounded-lg;
+  }
+}
+
+body {
+  background: var(--background);
+  font-family: Space Grotesk, sans-serif;
+}
